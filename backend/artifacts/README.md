@@ -1,0 +1,1 @@
+Trained model checkpoints are generated here; checkpoint files are gitignored.

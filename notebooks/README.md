@@ -1,0 +1,1 @@
+Explore dataset masks and class imbalance, visualize all-soil baseline, train and compare DeepLabV3+ and SegFormer, then inspect sand and big-rock errors. Move reusable logic into backend/app.
